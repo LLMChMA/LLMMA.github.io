@@ -5,14 +5,14 @@
     "name": "Chang Ma",
     "affiliation": "Shenzhen University",
     "affiliationUrl": "https://www.szu.edu.cn/",
-    "researchInterest": "AI4Sci",
-    "description": "Chang Ma — Shenzhen University. Research interests in AI4Sci, with publications on point cloud classification, plaque indication, and ESD circuit modeling.",
+    "researchInterest": "large language models (LLMs), with an emphasis on parameter-efficient fine-tuning (PEFT)",
+    "description": "Chang Ma — Shenzhen University. Research on large language models and parameter-efficient fine-tuning, including LoRA, QLoRA, AdaLoRA, DoRA, adapters, prompt and prefix tuning, IA3, and BitFit.",
     "biography": [
-      "My publications span robust 3D point cloud classification, real-time dental plaque indication, and electrostatic discharge circuit modeling."
+      "I am interested in efficient adaptation of pretrained models through low-rank methods (LoRA, AdaLoRA, and DoRA), quantized fine-tuning (QLoRA), adapter tuning, prompt and prefix tuning, and lightweight approaches such as IA³ and BitFit."
     ],
     "role": null,
     "email": null,
-    "github": null,
+    "github": "https://github.com/CVChMA",
     "cv": null,
     "scholar": "https://scholar.google.com/citations?user=m13FhsAAAAAJ&hl=en",
     "photo": "assets/img/portrait.jpg",
@@ -28,8 +28,10 @@
         "Dongfu Yin"
       ],
       "year": 2026,
-      "venue": "arXiv preprint arXiv:2607.19711",
-      "venue_short": "arXiv",
+      "venue": "Pattern Recognition and Computer Vision (PRCV)",
+      "venue_short": "PRCV",
+      "citationType": "article",
+      "citationVenue": "arXiv preprint arXiv:2607.19711",
       "submitted": "2026-07-22",
       "doi": "10.48550/arXiv.2607.19711",
       "url": "https://arxiv.org/abs/2607.19711",
@@ -44,7 +46,7 @@
         "claim_source": "https://dali936.github.io/",
         "claim_date": "2026-07-20",
         "independent_primary_confirmation": false,
-        "note": "Da Li's coauthor homepage labels the paper PRCV 2026 and reports acceptance. No independent proceedings/organizer record was found in this research. Google Scholar and arXiv identify the current version as a 2026 preprint."
+        "note": "PRCV 2026 acceptance was reported by the coauthor homepage and confirmed for display by the user. Paper/PDF links and BibTeX continue to identify the available arXiv version; no proceedings DOI or page numbers have been inferred."
       },
       "version_note": "Crossref also has an older 2025 SSRN record with the same title (10.2139/ssrn.5291141) and six authors. Do not merge that distinct version's author list or date into the user's current three-author arXiv paper.",
       "figure_reuse_note": "arXiv HTML states arXiv.org perpetual non-exclusive license. This is not by itself an explicit reuse license for figures; use original labeled schematic if no additional permission is established.",
@@ -54,7 +56,7 @@
         "https://arxiv.org/html/2607.19711v1",
         "https://dali936.github.io/"
       ],
-      "displayVenue": "arXiv preprint",
+      "displayVenue": "PRCV",
       "image": "assets/img/psft.png",
       "imageAlt": "PSFT framework figure from the shared paper",
       "imageCaption": "",
@@ -86,18 +88,18 @@
       "summary": "PIT combines a micro camera, green illumination, and neural plaque segmentation to visualize stained dental plaque beneath toothpaste foam in real time on a smartphone.",
       "summary_basis": "Abstract retrieved through Semantic Scholar; publisher page could not be inspected because of an access challenge",
       "author_spelling_note": "Use publisher-deposited Crossref spellings (Kaixin, Junfan, Keyu, Kaishun); Semantic Scholar uses hyphenated variants for some given names.",
-      "figure_reuse_note": "Semantic Scholar reports the OA PDF license as CCBY, but explicitly instructs verification at the source. ACM access challenge prevented independent source/license inspection; do not treat figure reuse permission as confirmed.",
+      "figure_reuse_note": "Original paper figure screenshot supplied by the author for use on this homepage; copied without alteration.",
       "sources": [
         "https://scholar.google.com/citations?user=m13FhsAAAAAJ&hl=en",
         "https://api.crossref.org/works/10.1145%2F3711875.3729124",
         "https://www.semanticscholar.org/paper/f41720008e79a2fb5e431c1417d4fe8a97f1b963"
       ],
       "displayVenue": "ACM MobiSys",
-      "image": "assets/img/pit.svg",
-      "imageAlt": "Original topic illustration of a toothbrush and phone for plaque indication",
-      "imageCaption": "Topic illustration",
-      "imageWidth": 360,
-      "imageHeight": 240
+      "image": "assets/img/pit-figure.png",
+      "imageAlt": "PIT teacher-student U-Net architecture with knowledge distillation and a PatchGAN discriminator for plaque segmentation",
+      "imageCaption": "",
+      "imageWidth": 1598,
+      "imageHeight": 614
     },
     {
       "id": "esd-lstm",
@@ -118,44 +120,44 @@
       "summary": "This work uses a long short-term memory network to calibrate an air electrostatic discharge circuit model.",
       "summary_basis": "Title only. No accessible abstract/full text was verified; no numerical performance or detailed mechanism should be added.",
       "author_spelling_note": "Crossref publisher record gives given=Yang, family=Jiang, so the author is Yang Jiang. Semantic Scholar reverses this to Jiang Yang; use the publisher-deposited record.",
-      "figure_reuse_note": "No open-access PDF or figure reuse license verified. Use an original labeled conceptual schematic if needed.",
+      "figure_reuse_note": "Original paper figure screenshot supplied by the author for use on this homepage; copied without alteration.",
       "sources": [
         "https://scholar.google.com/citations?user=m13FhsAAAAAJ&hl=en",
         "https://api.crossref.org/works/10.1109%2Fiwrfat65352.2025.11102835",
         "https://www.semanticscholar.org/paper/ffa245b6cf72c870fed618834fd0015d61f45f9e"
       ],
       "displayVenue": "IEEE iWRF&AT",
-      "image": "assets/img/esd.svg",
-      "imageAlt": "Original topic illustration of an ESD circuit model and LSTM calibration",
-      "imageCaption": "Topic illustration",
-      "imageWidth": 360,
-      "imageHeight": 240
+      "image": "assets/img/esd-figure.png",
+      "imageAlt": "Air-ESD equivalent circuit simulation, dataset generation, and LSTM-based calibration workflow",
+      "imageCaption": "",
+      "imageWidth": 1744,
+      "imageHeight": 918
     }
   ],
   "news": [
     {
-      "date": "2026-07-22",
-      "dateLabel": "Jul 22, 2026",
-      "before": "Our paper ",
+      "date": "2026-07-20",
+      "dateLabel": "Jul 20, 2026",
+      "before": "🎉 Our paper ",
       "linkText": "Point-Selection Fine-Tuning Framework for Robust Point Cloud Classification",
       "url": "https://arxiv.org/abs/2607.19711",
-      "after": " is available on arXiv."
-    },
-    {
-      "date": "2025-06-23",
-      "dateLabel": "Jun 23, 2025",
-      "before": "",
-      "linkText": "PIT: A Novel Toothbrush Providing Real-Time and Robust Plaque Indication During Brushing",
-      "url": "https://dl.acm.org/doi/10.1145/3711875.3729124",
-      "after": " was published in ACM MobiSys 2025."
+      "after": " has been accepted to PRCV 2026!"
     },
     {
       "date": "2025",
       "dateLabel": "2025",
-      "before": "Our paper on ",
-      "linkText": "air electrostatic discharge circuit model calibration",
+      "before": "🎉 Our paper ",
+      "linkText": "PIT: A Novel Toothbrush Providing Real-Time and Robust Plaque Indication During Brushing",
+      "url": "https://dl.acm.org/doi/10.1145/3711875.3729124",
+      "after": " has been accepted to ACM MobiSys 2025!"
+    },
+    {
+      "date": "2025",
+      "dateLabel": "2025",
+      "before": "🎉 Our paper ",
+      "linkText": "Calibration of Air Electrostatic Discharge Circuit Model with Long Short-Term Memory Network",
       "url": "https://ieeexplore.ieee.org/document/11102835/",
-      "after": " appears in IEEE iWRF&AT 2025."
+      "after": " has been accepted to IEEE iWRF&AT 2025!"
     }
   ]
 }
